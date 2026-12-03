@@ -1290,112 +1290,112 @@
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871eb0e59f4a5dda7d58_Switzer-BlackItalic.woff') format('woff');
+     src: url('../fonts/Switzer-BlackItalic.woff') format('woff');
      font-weight: 900;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871f7396e8293927b37d_Switzer-Regular.woff') format('woff');
+     src: url('../fonts/Switzer-Regular.woff') format('woff');
      font-weight: 400;
      font-style: normal;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871e549b6e5c9d969fa2_Switzer-Extrabold.woff') format('woff'), url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871e80b9834b0fcc726b_Switzer-Bold.woff') format('woff');
+     src: url('../fonts/Switzer-Extrabold.woff') format('woff'), url('../fonts/Switzer-Bold.woff') format('woff');
      font-weight: 700;
      font-style: normal;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871fc20eb9468247a510_Switzer-SemiboldItalic.woff') format('woff');
+     src: url('../fonts/Switzer-SemiboldItalic.woff') format('woff');
      font-weight: 600;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871f7396e8f04327b37c_Switzer-MediumItalic.woff') format('woff');
+     src: url('../fonts/Switzer-MediumItalic.woff') format('woff');
      font-weight: 500;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871f158009d3db4360ec_Switzer-Semibold.woff') format('woff');
+     src: url('../fonts/Switzer-Semibold.woff') format('woff');
      font-weight: 600;
      font-style: normal;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871ffca78240e0c4f10a_Switzer-Thin.woff') format('woff');
+     src: url('../fonts/Switzer-Thin.woff') format('woff');
      font-weight: 100;
      font-style: normal;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871f556df4cca26f9fa2_Switzer-ThinItalic.woff') format('woff');
+     src: url('../fonts/Switzer-ThinItalic.woff') format('woff');
      font-weight: 100;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871fe99b9824af7736a7_Switzer-Medium.woff') format('woff');
+     src: url('../fonts/Switzer-Medium.woff') format('woff');
      font-weight: 500;
      font-style: normal;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871f8d185a3f7534bfab_Switzer-Black.woff') format('woff');
+     src: url('../fonts/Switzer-Black.woff') format('woff');
      font-weight: 900;
      font-style: normal;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871fdea9dbb1ab7dc091_Switzer-BoldItalic.woff') format('woff'), url('https://assets.website-files.com/6224835145a1f5761aea9229/62248720bf2cca62faa4c64b_Switzer-ExtraboldItalic.woff') format('woff');
+     src: url('../fonts/Switzer-BoldItalic.woff') format('woff'), url('../fonts/Switzer-ExtraboldItalic.woff') format('woff');
      font-weight: 700;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871e549b6e7733969fa1_Switzer-ExtralightItalic.woff') format('woff');
+     src: url('../fonts/Switzer-ExtralightItalic.woff') format('woff');
      font-weight: 200;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871e4625dd43f774dd92_Switzer-Italic.woff') format('woff');
+     src: url('../fonts/Switzer-Italic.woff') format('woff');
      font-weight: 400;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871e48fd5d010d4fd7f2_Switzer-Light.woff') format('woff');
+     src: url('../fonts/Switzer-Light.woff') format('woff');
      font-weight: 300;
      font-style: normal;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871ffca78245dac4f109_Switzer-LightItalic.woff') format('woff');
+     src: url('../fonts/Switzer-LightItalic.woff') format('woff');
      font-weight: 300;
      font-style: italic;
      font-display: swap;
    }
    @font-face {
      font-family: 'Switzer';
-     src: url('https://assets.website-files.com/6224835145a1f5761aea9229/6224871e80b983500ccc726c_Switzer-Extralight.woff') format('woff');
+     src: url('../fonts/Switzer-Extralight.woff') format('woff');
      font-weight: 200;
      font-style: normal;
      font-display: swap;
