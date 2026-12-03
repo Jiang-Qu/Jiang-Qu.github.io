@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>Gallery | Jiang Qu</title>
+    <meta name="description" content="Jiang Qu 的旅行相册 — 按国家与日期整理的摄影集" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="images/logo_black-removebg-preview.png" rel="shortcut icon" type="image/x-icon" />
+    <link rel="stylesheet" href="assets/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="assets/gallery/gallery.css" />
+</head>
+<body>
+
+    <header class="topbar">
+        <a class="brand" href="index.html"><strong>QUIET FRAME</strong> · JIANG QU</a>
+        <nav class="topnav">
+            <a href="index.html">Home</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="gallery.html" class="active">Gallery</a>
+        </nav>
+    </header>
+
+    <!-- 总览：国家卡片，按国家 / 日期排序 -->
+    <main id="overview">
+        <section class="hero">
+            <div class="hero-kicker">Travel Photography</div>
+            <h1 class="hero-title">GALLERY<span class="outline">ROLLS</span></h1>
+            <p class="hero-sub">用相机记录我看过的世界 · Recording the evidence of my existence</p>
+        </section>
+        <div class="sortbar">
+            <span class="count" id="tripCount"></span>
+            <div class="sort-toggle">
+                <button data-sort="country" class="on">按国家</button>
+                <button data-sort="date">按日期</button>
+            </div>
+        </div>
+        <div class="country-list" id="countryList"></div>
+    </main>
+
+    <!-- 国家详情：左地图 + 地区列表，右照片流 -->
+    <main id="detail" class="detail">
+        <section class="detail-hero">
+            <button class="back-btn" id="backBtn">← All Countries</button>
+            <h1 class="detail-title" id="dTitle"></h1>
+            <div class="detail-meta" id="dMeta"></div>
+        </section>
+        <div class="detail-body">
+            <aside class="side">
+                <div class="map-box" id="map"></div>
+                <div class="map-caption">PHOTO LOCATIONS · 点击图钉跳转地区</div>
+                <div class="region-list" id="regionList"></div>
+            </aside>
+            <div id="photoFlow"></div>
+        </div>
+    </main>
+
+    <!-- 单张照片 Lightbox：左右切换 -->
+    <div class="lightbox" id="lightbox">
+        <div class="lb-top">
+            <span id="lbCounter"></span>
+            <button class="lb-close" id="lbClose" aria-label="关闭">×</button>
+        </div>
+        <div class="lb-stage">
+            <img class="lb-img" id="lbImg" alt="">
+            <button class="lb-arrow lb-prev" id="lbPrev" aria-label="上一张">←</button>
+            <button class="lb-arrow lb-next" id="lbNext" aria-label="下一张">→</button>
+        </div>
+        <div class="lb-cap">
+            <div class="rname" id="lbRegion"></div>
+            <div class="sub" id="lbSub"></div>
+        </div>
+    </div>
+
+    <script src="assets/leaflet/leaflet.js"></script>
+    <script src="assets/gallery/data.js"></script>
+    <script src="assets/gallery/gallery.js"></script>
+</body>
+</html>
